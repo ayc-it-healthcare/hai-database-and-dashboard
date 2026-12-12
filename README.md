@@ -39,8 +39,7 @@ This repository contains my Week 1 and Week 2 deliverables for AYC IT Healthcare
 - **Query Language:** SQL
 - **Visualization:** Microsoft Power BI
 - **Data Sources:** California Department of Public Health (CDPH), CDC PLACES
-
-## 
+ 
 ## How to Run
 
 ### Prerequisites
