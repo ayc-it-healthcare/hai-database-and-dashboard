@@ -40,6 +40,57 @@ This repository contains my Week 1 and Week 2 deliverables for AYC IT Healthcare
 - **Visualization:** Microsoft Power BI
 - **Data Sources:** California Department of Public Health (CDPH), CDC PLACES
 
+## 
+## How to Run
+
+### Prerequisites
+
+- PostgreSQL and pgAdmin 4
+- Microsoft Power BI Desktop
+- Original CDPH and CDC PLACES datasets (linked below)
+
+### Database Setup
+
+1. Create a local PostgreSQL database named
+   `ayc_healthcare_access`.
+2. Review `week2_healthcare_access_schema.sql` for the
+   Week 2 database structure.
+3. Refer to the Week 1 schema and
+   `week2_cdph_schema_update.sql` for earlier schema
+   versions and incremental changes. Do not execute
+   both schema versions indiscriminately.
+4. Refer to the setup scripts and `README.txt` for
+   staging table and query examples.
+5. Download the original datasets and import them into
+   the appropriate PostgreSQL tables using pgAdmin.
+   The full data-loading workflow is not automated
+   in this repository.
+6. After loading the data, run the analytical SQL
+   queries to examine healthcare facility and
+   community health indicators.
+
+### Power BI Dashboard
+
+1. Open `week2_AYC_Healthcare_Dashboard.pbix`
+   in Power BI Desktop.
+2. Update the PostgreSQL connection settings and
+   local CSV source paths as needed.
+3. Refresh the data after configuring the connections.
+4. Use the dashboard filters to explore healthcare
+   facilities and community health indicators.
+
+The included PDF provides a static preview of the
+dashboard without requiring a database connection.
+
+### Notes
+
+- The original datasets are not included.
+- The project was developed in a local environment.
+- Database credentials and local file paths must be
+  configured by each user.
+- This is a preliminary development implementation,
+  not a production deployment.
+
 ## Data Sources
 
 ### 1. California Department of Public Health (CDPH)
