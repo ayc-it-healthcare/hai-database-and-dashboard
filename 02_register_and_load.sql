@@ -1,3 +1,0 @@
--- Placeholder: Data registration and loading were
--- performed separately during database implementation.
--- No executable SQL statements are included.

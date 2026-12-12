@@ -1,4 +1,3 @@
-
 # Healthcare Access Intelligence Platform
 
 **AYC IT Healthcare | Database & Business Intelligence**
